@@ -7,35 +7,54 @@ The application downloads a published HTML document, extract character informati
 
 # Technologies used
 C#
+
 .Net
-HtmlAgilityPact
+
+HtmlAgilityPack
+
 HTTP Client
+
 XPath
+
 Dictionaries and nested loops
 
 # How it works
 Retrieves the published Google Docs document using an HTTP GET request.
+
 Parses the HTML using HtmlAgilityPack.
+
 Extracts the x-coordinate, character and y-coordinate from each table row.
+
 Stores characters in a dictionary using coordinate pairs.
+
 Tracks the maximum x and y coordinates.
+
 Reconstructs the grid and prints the hidden message.
 
 # How to run
 Clone the repository.
+
 Open the project in Visual Studio or VS Code.
+
 Restore the NuGet packages.
+
 Run the application using:
 
 dotnet run
 
 # Concepts Demonstrated
 HTTP communication
+
 HTML parsing
+
 Data extraction
+
 Dictionary-based data storage
+
 Coordinate mapping
+
 Nested iteration
+
 Input validation
 
 
